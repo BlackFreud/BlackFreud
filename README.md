@@ -1,10 +1,10 @@
 # Jan Froyd R. Item, CE
 
-**Civil engineering tools, construction documentation & Google Workspace automation**
+**Civil engineering software, offline-first web & Android apps, and workflow automation**
 
-I build practical engineering tools and workflow automation for repetitive civil engineering, laboratory, and construction documentation tasks. I am a PRC-licensed civil engineer and Laboratory Custodian for the Surveying Laboratory at the University of Mindanao.
+I build civil engineering tools, offline-first web and Android applications, and workflow automation for repetitive engineering, laboratory, and construction operations. I am a PRC-licensed civil engineer and Laboratory Custodian for the Surveying Laboratory at the University of Mindanao.
 
-My operational work covers construction submittal/RFI tracking, Google Workspace and Apps Script automation, offline browser workbenches, and laboratory audit systems. Institutional and client source repositories remain private.
+Across public and private projects, my work spans surveying and structural calculators, laboratory inventory and attendance systems backed by PostgreSQL/Supabase and Python, Google Workspace and Apps Script automation, and Kotlin/Jetpack Compose mobile apps designed to work without constant connectivity. Institutional, client, and in-development repositories remain private.
 
 **Tagum City, Philippines (UTC+8) | Open to remote part-time roles (10–20 hrs/week)**
 
@@ -22,7 +22,7 @@ My operational work covers construction submittal/RFI tracking, Google Workspace
 
 - [CE-LERMS — Equipment borrowing automation](https://janfroyd.pages.dev/work/ce-lerms): phone-to-PDF workflow using Google Sheets, Apps Script, Drive, and Gmail. Piloted in the Surveying Laboratory (28 borrow transactions, 181 item lines); institutional source is private.
 - [Forms Batch Maker — Offline forms and faculty workbench](https://janfroyd.pages.dev/work/forms-batch-maker): browser-based tools generating 8 form types for classes up to 50 students, Sheets-synced KPI tracking, grade forecasts across 55 course policies, and 10/10 automated tests passing; source is private.
-- [PresenCE — Governed event attendance rollout](https://janfroyd.pages.dev/work/presence): multi-phone QR attendance workflow piloted live (77 of 127 students recorded, 0 double counts, two-person Finalize), 16 tagged releases to v2.5.1, role handouts, and synthetic 50,000-student load testing; source is private.
+- [PresenCE — Governed event attendance rollout](https://janfroyd.pages.dev/work/presence): offline-first Android/Supabase attendance system with Ed25519-signed QR IDs, piloted live (77 of 127 students recorded, 0 double counts, two-person Finalize), 16 tagged releases to v2.5.1, role handouts, and synthetic 50,000-student load testing; source is private.
 
 ## Background
 
@@ -30,6 +30,6 @@ Previously, I worked as a Project Engineer for Construction Support & Renovation
 
 BS Civil Engineering, University of Mindanao (PRC-licensed Civil Engineer, COSH & BOSH Safety Officer 2). M.Eng. in Civil Engineering currently in progress.
 
-**Core tools:** Google Sheets, Apps Script, Python, JavaScript/TypeScript, React, FastAPI, AutoCAD, Revit, ETABS, STAAD Pro.
+**Core tools:** Python (FastAPI, Streamlit, SciPy), TypeScript/JavaScript (React, Vite, Cloudflare Workers), Kotlin (Android, Jetpack Compose, Room), PostgreSQL/Supabase, Google Sheets & Apps Script, AutoCAD, Revit, ETABS, STAAD Pro.
 
 I use AI coding assistants with human engineering review and verification during development.
